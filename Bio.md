@@ -2,7 +2,7 @@
 
 # 300 word Bio
 
-I’m a digital and print designer with extensive experience in client-side relations. I have years of experience in design schooling as well as real-world design projects. I have two AA degrees, a BA in Visual Communication design, UX certificate, and a minor in 3D Animation. I’m looking to utilize my skills in digital design, graphic design and illustration. I want to use my skills to make products that move the world in a better direction and not continue to slow decline of the uneducated masses.
+Kevin is a web & UX designer that cares about great design and matching the right products with the right clients. He is a self-motivated designer who has completed projects on his own and as part of a team. He has completed an AS in Web Design, a BA in Visual Communication Design and a UX Certificate. Kevin is always in the process of learning more about design and design software and looks forward to new technologies and techniques to complete his designs. Using a combination of a thoughtful design process, hand-drawn art and digital design, Kevin has a strong design workflow for any assignment.
 
 # 150 word Bio
 
