@@ -20,16 +20,7 @@ What is this? Why does it exist? Goals? Who are you? Bio content?
 ### My UX Projects
 * Kid's Game
 * EWU VCD site
-* Book Covers
-* Porky's Donuts
-* Posters
 * Bespoke Dashboard
 * INNC website
-* Store Website
-* PUB redesign
-* Spark Central
-* THC Cooking Products
+* DirecTV redesign
 * Holiday Hoopla
-* Math Pathways Brochure
-* InMotion Flyers/Brochures
-* Circus Poster
